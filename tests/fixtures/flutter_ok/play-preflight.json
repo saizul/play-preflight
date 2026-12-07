@@ -1,0 +1,8 @@
+{
+  "min_target_sdk": 36,
+  "last_version_code": 41,
+  "privacy_policy_url": "https://shop.saizul.com/privacy",
+  "has_accounts": true,
+  "account_deletion_url": "https://shop.saizul.com/delete-account",
+  "declared_permissions": ["FOREGROUND_SERVICE_DATA_SYNC"]
+}
